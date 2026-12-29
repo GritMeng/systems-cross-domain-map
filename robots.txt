@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gritmeng.github.io/systems-cross-domain-map/sitemap.xml
